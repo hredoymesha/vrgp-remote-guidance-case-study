@@ -21,6 +21,10 @@ Responsibilities included:
 - final presentation preparation
 - team coordination across project roles
 
+## Recognition
+
+The project was shown at the ICT Showroom 2022 Student Project Exhibition and Competition and won three categories: Best Presentation (public vote), Best Technical Content (public vote) and Best Global Potential (jury nomination). The awards belong to the whole team of seven students. My role in the team was project management.
+
 ## Skills Demonstrated
 
 - Project management

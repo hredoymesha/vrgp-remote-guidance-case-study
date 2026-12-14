@@ -361,3 +361,27 @@ h3 {
     grid-template-columns: 1fr;
   }
 }
+
+.recognition-text {
+  max-width: 740px;
+  color: var(--muted);
+  font-size: 18px;
+}
+
+.award-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 28px 0;
+}
+
+.sources {
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+@media (max-width: 760px) {
+  .award-grid {
+    grid-template-columns: 1fr;
+  }
+}
