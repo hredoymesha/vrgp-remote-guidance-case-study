@@ -40,6 +40,8 @@ The project was shown at the ICT Showroom 2022 Student Project Exhibition and Co
 index.html
 styles.css
 assets/vrgp-guidance-flow.svg
+assets/og-image.png
+assets/favicon.svg
 ```
 
 ## How to View
