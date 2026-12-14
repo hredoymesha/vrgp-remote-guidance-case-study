@@ -1,6 +1,6 @@
 # VRGP Remote Guidance Case Study
 
-This is a public portfolio case study based on a university project where I worked as the Project Manager for a Vessel Remote Guidance Protocol implementation concept.
+This is a public portfolio case study based on a university project where I worked as the Project Manager for a Vessel Remote Guidance Protocol implementation project.
 
 ## Project Purpose
 
