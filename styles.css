@@ -361,6 +361,10 @@ h3 {
 }
 
 @media (max-width: 520px) {
+  .nav {
+    gap: 14px;
+  }
+
   .section {
     padding: 62px 5vw;
   }

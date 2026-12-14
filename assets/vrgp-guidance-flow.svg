@@ -27,8 +27,8 @@
 
   <rect x="126" y="110" width="708" height="58" rx="14" fill="#0E2232"/>
   <text x="150" y="146" fill="#F8FAFC" font-family="Georgia, Times New Roman, serif" font-size="24" font-weight="700">Remote Vessel Guidance Operations View</text>
-  <circle cx="762" cy="139" r="8" fill="#22C55E"/>
-  <text x="778" y="145" fill="#BDEDE6" font-family="Georgia, Times New Roman, serif" font-size="14" font-weight="700">Live concept</text>
+  <circle cx="762" cy="139" r="8" fill="#38BDF8"/>
+  <text x="778" y="145" fill="#BDEDE6" font-family="Georgia, Times New Roman, serif" font-size="14" font-weight="700">Concept</text>
 
   <rect x="126" y="194" width="454" height="292" rx="18" fill="#0D2130" stroke="#24465B" stroke-width="2"/>
   <rect x="126" y="194" width="454" height="292" rx="18" fill="url(#mapGrid)" opacity="0.68"/>
