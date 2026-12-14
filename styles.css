@@ -20,6 +20,12 @@ html {
   scroll-behavior: smooth;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 body {
   margin: 0;
   font-family: Georgia, "Times New Roman", serif;
@@ -115,6 +121,7 @@ h2,
 h3,
 p {
   margin-top: 0;
+  overflow-wrap: break-word;
 }
 
 h1 {
@@ -301,6 +308,7 @@ h3 {
   border-radius: 8px;
   background: #fff;
   box-shadow: 0 8px 22px rgba(19, 34, 53, 0.07);
+  overflow-wrap: break-word;
 }
 
 .site-footer {
@@ -330,7 +338,7 @@ h3 {
 
   .hero,
   .two-column {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .hero {
@@ -344,7 +352,11 @@ h3 {
   .metric-grid,
   .card-grid,
   .feature-list {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .section[id] {
+    scroll-margin-top: 3rem;
   }
 }
 
@@ -357,7 +369,41 @@ h3 {
     padding-inline: 5vw;
   }
 
+  .section[id] {
+    scroll-margin-top: 9rem;
+  }
+
   .timeline-item {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 340px) {
+  h1 {
+    font-size: 36px;
+  }
+}
+
+.recognition-text {
+  max-width: 740px;
+  color: var(--muted);
+  font-size: 18px;
+}
+
+.award-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 28px 0;
+}
+
+.sources {
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+@media (max-width: 760px) {
+  .award-grid {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
