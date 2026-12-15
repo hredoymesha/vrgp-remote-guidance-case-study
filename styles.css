@@ -323,6 +323,7 @@ h3 {
 
 .site-footer p {
   margin-bottom: 0;
+  overflow-wrap: anywhere;
 }
 
 @media (max-width: 880px) {
